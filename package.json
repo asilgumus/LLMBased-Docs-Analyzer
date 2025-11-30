@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "@tailwindcss/cli": "^4.1.17",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "tailwindcss": "^4.1.17"
+  }
+}

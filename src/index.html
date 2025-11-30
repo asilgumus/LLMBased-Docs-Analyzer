@@ -1,0 +1,48 @@
+    <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="./style.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="main">
+        <div id="icMain">
+            <!-- label (fileDrop) içinde input; file-info ETİKETİN DIŞINDA ve hemen altında -->
+            <label for="docAttach" id="fileDrop">
+                Dosya seçmek için tıklayın veya sürükleyin
+                <input type="file" id="docAttach" accept="image/*">
+            </label>
+
+            <div id="file-info" aria-live="polite" style="display: none;">
+                <button id="remove-file-button" aria-label="Dosyayı kaldır">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" width="24" height="24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+                <div id="file-name">dosya_adi.pdf</div>
+            </div>
+
+            <!-- Submit button ekledik -->
+            <button id="submit-button" type="button"
+                style="margin-top: 1rem; padding: 0.6rem 1.2rem; border-radius: 8px; background-color: #352415; color: white; font-weight: 600; cursor: pointer;">
+                Gönder
+            </button>
+
+            <!-- Response display area -->
+            <div id="response-area">
+                <h3>AI Yanıtı:</h3>
+                <div id="response-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

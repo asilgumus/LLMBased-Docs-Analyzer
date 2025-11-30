@@ -1,0 +1,118 @@
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F3ECDC;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+
+  #main {
+    background-color: #5E1010;
+    width: 800px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;   /* alt alta dizmek için */
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    padding: 2rem;
+    box-sizing: border-box;
+  }
+
+  /* --- File drop kutusu --- */
+  #fileDrop {
+    width: 100%;
+    max-width: 600px;
+    /* çok büyük padding yerine mantıklı min-height ve daha küçük padding */
+    padding: 8rem;           /* iç boşluk: önceki 10rem yerine makul değer */
+    min-height: 160px;         /* sabit görsel yükseklik */
+    border: 2px dashed #421F16;
+    border-radius: 12px;
+    background-color: #F3ECDC;
+    text-align: center;
+    cursor: pointer;
+    margin: 0 auto;
+    color: #421F16;
+    transition: all 0.18s ease;
+    display: flex;             /* içerik ortalamak için flex kullan */
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  #fileDrop:hover {
+    border-color: #7A5A50;
+    background-color: #F7F1E6;
+  }
+
+  /* input gizle */
+  #docAttach {
+    display: none;
+  }
+
+  /* --- File info (ALTI) --- */
+  #file-info {
+    display: none;             /* başlangıçta gizli */
+    width: 100%;
+    max-width: 600px;
+    margin-top: 1rem;          /* fileDrop'un ALTINA boşluk */
+    padding: 1rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+    color: #374151;
+    text-align: left;          /* içeriği sola hizala */
+  }
+
+  #file-name {
+    margin: 0 0 0.5rem 0;
+    word-break: break-all;     /* uzun isimleri taşır */
+  }
+
+  #remove-file-button {
+    display: inline-block;
+    background-color: #421F16;
+    border: none;
+    color: #F3ECDC;
+    padding: 0.45rem 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  #remove-file-button:hover {
+    background-color: #DC2626;
+  }
+
+  /* --- Response area --- */
+  #response-area {
+    display: none;
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    max-width: 600px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #response-area h3 {
+    margin: 0 0 0.5rem 0;
+    color: #421F16;
+  }
+
+  #response-content {
+    color: #374151;
+    line-height: 1.5;
+  }
+
+  /* responsive küçük ekranlar */
+  @media (max-width: 640px) {
+    #main { width: calc(100% - 2rem); height: auto; padding: 1rem; }
+    #fileDrop, #file-info, #response-area { max-width: 100%; }
+  }
